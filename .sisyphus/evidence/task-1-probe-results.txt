@@ -1,0 +1,23 @@
+Task 1 - Rust request-fidelity handshake probe results
+Date: 2026-02-14
+
+Scope:
+- SRT handshake viability probe via login endpoint profile (legacy anchor: srtgo/srt.py).
+- KTX invalid fingerprint/header profile classification path (legacy anchor: srtgo/ktx.py).
+
+Verification commands:
+- cargo test -p core probe_srt_handshake -- --nocapture
+  Result: PASS
+  Outcome marker: SRT handshake accepted with status 200 and login response marker.
+
+- cargo test -p core probe_ktx_invalid_profile -- --nocapture
+  Result: PASS
+  Outcome marker: controlled error classification InvalidFingerprintProfile.
+
+Go / No-Go evidence:
+- SRT: GO (handshake profile accepted in probe path).
+- KTX invalid profile: NO-GO by design, classified safely before network probe dispatch.
+
+Detailed logs:
+- .sisyphus/evidence/task-1-srt-probe.txt
+- .sisyphus/evidence/task-1-ktx-failure-probe.txt

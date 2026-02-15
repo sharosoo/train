@@ -1,0 +1,25 @@
+Task 10 — Macro behavior frontend runtime
+===========================================
+Date: 2026-02-15T13:02:33+09:00
+
+Files modified:
+  src/pages.ts — date/time helpers, AppState.selectedTrains, multi-select train UI, macro loop payment page
+  src/style.css — checkbox, candidate list, macro progress, stop button styles
+  src/macro-flow.test.ts — 14 new tests (date/time, multi-select, macro loop paths)
+  e2e/smoke.spec.ts — multi-select flow (2 trains), candidate count assertion
+
+Verification:
+  npm run test: 101 passed (6 files)
+  npm run test:e2e: 1 passed
+  npm run build: dist/ produced clean
+  npx tsc --noEmit: zero errors
+
+=== Chunk 2 Verification (2026-02-15) ===
+Macro retry loop (search+reserve cycles) implemented and verified.
+
+npm run test: 110 passed (6 files)
+  - macro-flow.test.ts: 31 tests (8 macro command wiring tests including multi-cycle, stop, skip-unreservable, reserve-error-retry, offline fallback)
+  - Fixed 2 test failures: makeTrain helper needed explicit hasWaitingList=false for truly unreservable trains (hasSeat=false alone still has hasWaitingList=true)
+
+npm run test:e2e: 1 passed (smoke.spec.ts)
+npm run build: clean (tsc + vite, 39.77 kB JS, 16.07 kB CSS)

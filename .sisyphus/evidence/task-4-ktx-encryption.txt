@@ -1,0 +1,29 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running unittests src/lib.rs (target/debug/deps/core-1f30082c7e53afa1)
+
+running 1 test
+encrypted=NWVYeWc2c3E2VzRzcEd2cHNibXFxUT09
+sha256=fb72f318c4cd8e747e3a04dfa9da7884c463123978537c1fa94b7cd569bc38e4
+test ktx::tests::ktx_encrypt_password_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 19 filtered out; finished in 0.00s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running unittests src/lib.rs (target/debug/deps/core-1f30082c7e53afa1)
+
+running 8 tests
+encrypted=NWVYeWc2c3E2VzRzcEd2cHNibXFxUT09
+sha256=fb72f318c4cd8e747e3a04dfa9da7884c463123978537c1fa94b7cd569bc38e4
+test ktx::tests::ktx_netfunnel_reuses_cache_before_ttl ... ok
+test ktx::tests::ktx_encrypt_password_golden ... ok
+test ktx::tests::ktx_netfunnel_waits_and_completes ... ok
+test ktx::tests::ktx_login_fetches_key_and_encrypts_password ... ok
+test ktx::tests::ktx_result_check_maps_known_codes ... ok
+KTX invalid profile outcome: Err(ProbeFailure { provider: "KTX", classification: InvalidFingerprintProfile, detail: "KTX fingerprint mismatch in User-Agent" })
+test ktx::tests::ktx_search_train_returns_no_results_after_filtering ... ok
+test ktx::tests::ktx_search_train_filters_using_seat_and_waiting_flags ... ok
+test tests::probe_ktx_invalid_profile ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.00s
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.01s

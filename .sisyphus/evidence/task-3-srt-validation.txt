@@ -1,0 +1,23 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running unittests src/lib.rs (target/debug/deps/core-1f30082c7e53afa1)
+
+running 7 tests
+test providers::srt::tests::srt_invalid_station_returns_controlled_error ... ok
+test providers::srt::tests::srt_login_form_membership_parity ... ok
+test providers::srt::tests::srt_login_form_phone_parity_strips_hyphen ... ok
+test providers::srt::tests::srt_netfunnel_flow_retries_and_accepts_already_completed ... ok
+test providers::srt::tests::srt_netfunnel_param_shape_parity ... ok
+SRT probe outcome: Ok(ProbeSuccess { provider: "SRT", detail: "SRT handshake accepted with status 200 and login response marker" })
+test providers::srt::tests::srt_search_form_includes_station_mapping_and_netfunnel_key ... ok
+test tests::probe_srt_handshake ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running unittests src/lib.rs (target/debug/deps/core-1f30082c7e53afa1)
+
+running 1 test
+test providers::srt::tests::srt_invalid_station_returns_controlled_error ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.00s
+

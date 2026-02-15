@@ -1,0 +1,7 @@
+
+running 1 test
+masked card snapshot: CardSettings { number: "<redacted>", password: "<redacted>", birthday: "<redacted>", expire: "<redacted>", card_ok: true }
+test storage::tests::secure_store_card_roundtrip ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.00s
+
