@@ -1,0 +1,25 @@
+{
+  "productName": "train-tauri",
+  "version": "0.1.0",
+  "identifier": "com.lapis42.train",
+  "bundle": {
+    "active": false
+  },
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "기차예약 - 철도 예약",
+        "width": 480,
+        "height": 720,
+        "resizable": true,
+        "center": true
+      }
+    ]
+  }
+}
